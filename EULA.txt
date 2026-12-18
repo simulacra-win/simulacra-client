@@ -1,0 +1,99 @@
+SIMULACRA END USER LICENCE AGREEMENT
+
+Last updated: 18 December 2026
+
+This agreement is between you and the developer of Simulacra ("we", "us"). By installing or
+using Simulacra (the "Software") you agree to it. If you don't agree, don't install or use the
+Software.
+
+You must be at least 13 years old to use the Software. If you are under 18, make sure a parent
+or guardian has read this agreement and agrees to your use of it.
+
+1. LICENCE
+
+We give you a free, personal, non-exclusive, non-transferable licence to install and use the
+Software on computers you own or control, for your own non-commercial use.
+
+2. WHAT YOU MAY NOT DO
+
+You may not:
+(a) sell, rent, lend, share or redistribute the Software, or offer it as a service to others;
+(b) copy the Software, except as needed to install and use it;
+(c) decompile, disassemble or reverse engineer the Software, except where the law allows it
+    despite this restriction;
+(d) change the Software, or remove or alter any notices in it;
+(e) use the Software to break any law, or the terms of any game or service.
+
+3. AN UNOFFICIAL TOOL
+
+The Software is an unofficial companion for Raid: Shadow Legends. It is not affiliated with,
+endorsed, sponsored or approved by Plarium Global Ltd. Raid: Shadow Legends and its content are
+trademarks and copyright of Plarium Global Ltd.
+
+The Software reads information from the game while it runs on your computer, and the game's data
+from your installation of it. It does not change the game, its files, or what it sends to the
+game's servers. Whether to use a third-party tool with a game is your decision: you are
+responsible for following the game's terms, and we are not responsible for anything the game's
+publisher does to your game account.
+
+4. UPDATES AND ONLINE SERVICES
+
+We may release updates. The Software checks for them and installs one when you choose to. Some
+updates may be required for the Software to keep working, for example after the game changes.
+This agreement covers updates too, as it stands when each update is released.
+
+Some features may use online services that we run. We may change, limit or stop any online
+service at any time, and we may suspend or end your access to one if you misuse it or break this
+agreement. Features offered as part of an online service may come with their own terms, which
+you will be asked to accept before using them.
+
+5. YOUR DATA AND PRIVACY
+
+Your game account's information, your gear and your settings stay on your computer. What the
+Software sends, and why, is set out in the Simulacra Privacy Notice
+(https://github.com/simulacra-win/simulacra-client/blob/main/PRIVACY.md).
+
+Because your data is kept only on your computer, we can't restore it if it is lost. Keeping your
+own backups of it is your responsibility.
+
+6. OWNERSHIP
+
+The Software is licensed, not sold. We keep all rights in it that this agreement doesn't give
+you.
+
+7. NO WARRANTY
+
+The Software is free and provided "as is". As far as the law allows, we give no warranty that it
+is accurate, fit for any purpose, free of errors or always available. Its results, such as gear
+builds, team suggestions and plans, are estimates: check them before relying on them. Any change
+you make to your game account because of them, such as re-gearing a champion or spending
+resources, is your own decision and your own responsibility.
+
+8. LIABILITY
+
+As far as the law allows, we are not liable for any loss or damage arising from your use of the
+Software or your inability to use it, including loss of game progress, items, accounts or data.
+
+Nothing in this agreement limits or excludes liability for death or personal injury caused by
+negligence, for fraud, or for anything else that cannot be limited or excluded by law. If you
+are a consumer, nothing in this agreement affects your legal rights as a consumer.
+
+9. ENDING THIS AGREEMENT
+
+You can end this agreement at any time by uninstalling the Software. It ends automatically if
+you break it. When it ends, you must stop using the Software and uninstall it. Sections 3, 6, 7,
+8 and 10 continue after it ends.
+
+10. GENERAL
+
+This agreement, together with any terms you accept for an online service under section 4, is the
+whole agreement between you and us about the Software. We may change this agreement; the
+version that applies is the one released with the version of the Software you are using. If any
+part of it is found unenforceable, the rest still applies.
+This agreement is governed by the law of England and Wales, and the courts of England and Wales
+have jurisdiction, though if you are a consumer living elsewhere you keep the protection of the
+law where you live.
+
+CONTACT
+
+admin@simulacra.win
