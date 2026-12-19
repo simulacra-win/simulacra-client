@@ -1,4 +1,8 @@
-# Simulacra
+<p align="center">
+  <img src="assets/simulacra.svg" alt="Simulacra" width="160">
+</p>
+
+<h1 align="center">Simulacra</h1>
 
 A free desktop companion for Raid: Shadow Legends. Simulacra reads your own account from the
 running game and helps you get more out of what you already have: gear, teams, events and
